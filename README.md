@@ -1,86 +1,112 @@
 # Windows Endpoint Security Auditor
 
-**PowerShell-based endpoint security auditing and threat investigation toolkit**
-
-Developed by Giuliano Bagni.
+**Windows Security Auditing, Endpoint Analysis and Threat Investigation**
 
 ## Overview
 
-Windows Endpoint Security Auditor is a PowerShell-based tool designed to collect and analyze security-related information from Windows computers.
+Windows Endpoint Security Auditor is a PowerShell-based cybersecurity tool designed to analyze the security posture of Windows workstations and servers.
 
-The project aims to support system administrators, cybersecurity professionals and incident response teams in identifying suspicious activities, reviewing endpoint security configurations and collecting information for further investigation.
+The project focuses on identifying potential security risks, suspicious activities, unauthorized network connections and endpoint security misconfigurations.
 
-## Current Features
+It is designed to support IT system administrators, cybersecurity consultants and security professionals during security assessments and incident investigations.
+
+## Key Features
 
 ### Network Security Analysis
 
-- Established TCP connection analysis
+- TCP connection analysis
 - Local and remote IP address identification
 - Network port analysis
-- Process identification and executable paths
-- Listening port enumeration
-- Suspicious network activity indicators
+- Process and network connection correlation
+- Identification of potentially suspicious network activities
 
-### Process Analysis
+### Process Security Analysis
 
-- Identification of potentially suspicious processes
-- Living-off-the-land binary monitoring
-- Process ID and executable path collection
-- Process command-line inspection
+- Running process analysis
+- Suspicious process identification
+- Executable path inspection
+- Process command-line analysis
+- Identification of potentially dangerous system utilities
 
-### Microsoft Defender
+### Microsoft Defender Security Analysis
 
 - Antivirus protection status
-- Configured antivirus exclusions
+- Antivirus exclusion analysis
 - Threat detection history
-- Detection event collection
-- Quick antivirus scan
+- Security event collection
+- Antivirus scanning
 
 ### Endpoint Inventory
 
-- Sysmon service detection
 - Installed software inventory
-- Software versions and publishers
-- Installation dates
+- Software version and publisher identification
+- Sysmon availability verification
+- Endpoint security information collection
 
 ### Security Reporting
 
-- Automated text-based security reports
-- Hostname and execution timestamp
-- Structured security information
-- Local report generation
+- Automated security snapshot generation
+- Structured security reports
+- Security information collection for further investigation
+- Support for security assessments and incident response
 
-## Requirements
+## Project Objectives
 
-- Windows operating system
-- PowerShell
-- Administrator privileges
-- Microsoft Defender Antivirus for Defender-related checks
-- WinRM for optional remote execution
+- Improve Windows endpoint security visibility
+- Automate preliminary security assessments
+- Identify potential security misconfigurations
+- Support threat detection and investigation
+- Reduce manual security auditing activities
+- Provide structured information for security professionals
 
-## Usage
+## Development Roadmap
 
-Open PowerShell with administrator privileges, navigate to the script directory and execute:
+The following capabilities are planned for future releases:
 
-```powershell
-.\Check-SecuritySnapshot.ps1
-```
-
-The current prototype automatically requests a Microsoft Defender Quick Scan. Review the script before execution.
-
-## Output
-
-The script generates a text-based security report using the following naming convention:
-
-```text
-SecuritySnapshot_HOSTNAME_YYYYMMDD_HHMMSS.txt
-```
-
-Reports may contain sensitive system information, IP addresses, usernames, executable paths and command-line arguments. Store them securely and do not publish reports containing real endpoint data.
-
-## Planned Features
-
-- Configurable process and software exclusions
-- Optional antivirus scanning
 - Windows Firewall auditing
-- Windows
+- Windows Update verification
+- Local administrator account auditing
+- Windows service security analysis
+- Startup application analysis
+- BitLocker security verification
+- File integrity and hash analysis
+- VirusTotal integration
+- Security risk scoring
+- AI-powered threat analysis
+- HTML, JSON and PDF reporting
+- Centralized security management
+- Web-based administration dashboard
+- Remote endpoint security auditing
+
+## Technologies
+
+- Microsoft Windows
+- PowerShell
+- Microsoft Defender
+- Windows Registry
+- Windows Management Instrumentation (WMI)
+- Common Information Model (CIM)
+- Sysmon
+- Artificial Intelligence — planned integration
+
+## Target Audience
+
+- IT System Administrators
+- Cybersecurity Consultants
+- Security Analysts
+- Incident Response Teams
+- Digital Forensics Professionals
+- IT Infrastructure Managers
+
+## Project Status
+
+**Active Development — Prototype**
+
+An initial PowerShell prototype has been developed.
+
+The project is undergoing further development, with security reviews, functional testing and additional capabilities planned.
+
+## Software Availability
+
+This public repository is dedicated to:
+
