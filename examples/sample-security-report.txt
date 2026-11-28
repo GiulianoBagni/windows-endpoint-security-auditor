@@ -1,0 +1,53 @@
+SECURITY SNAPSHOT - DEMO-PC01
+SYNTHETIC EXAMPLE | English adaptation | Not an actual scan
+Date/Time: 2026-11-28 10:00:00
+Execution user: demo-admin
+
+ACTIVE NETWORK CONNECTIONS (ESTABLISHED)
+192.0.2.10:51001 -> 198.51.100.20:443 | PID:4200 | Proc:msedge
+192.0.2.10:51002 -> 203.0.113.30:443 | PID:5100 | Proc:powershell
+
+ALL TCP CONNECTIONS (excerpt)
+Local address     Port   Remote address    Port  State        PID
+192.0.2.10        51001  198.51.100.20     443   Established  4200
+192.0.2.10        51002  203.0.113.30      443   Established  5100
+0.0.0.0           135    0.0.0.0           0     Listen       900
+
+SUSPICIOUS PROCESSES WITH NETWORK CONNECTIONS
+Process: powershell
+PID: 5100
+Path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+RemoteAddr: 203.0.113.30
+RemotePort: 443
+CommandLine: powershell.exe [synthetic arguments omitted]
+Note: requires manual review; not proof of compromise.
+
+WINDOWS DEFENDER - GENERAL STATUS (excerpt)
+AntivirusEnabled: True
+RealTimeProtectionEnabled: True
+AntivirusSignatureLastUpdated: 2026-11-28 08:00:00
+
+WINDOWS DEFENDER - CONFIGURED EXCLUSIONS
+ExclusionPath: none in this example
+ExclusionProcess: none in this example
+ExclusionExtension: none in this example
+
+WINDOWS DEFENDER - THREAT HISTORY
+No entries in synthetic example.
+
+WINDOWS DEFENDER - DETECTION LOG
+No entries in synthetic example.
+
+DEFENDER QUICK SCAN
+Simulated request accepted; no scan actually performed.
+
+SYSMON AVAILABILITY
+Status: Running | Name: Sysmon64
+
+INSTALLED SOFTWARE (excerpt)
+DisplayName       DisplayVersion   Publisher
+Demo Application  1.0.0            Example Publisher
+
+END OF REPORT
+All data is fictional. IP addresses use documentation ranges (RFC 5737).
+Absence of findings does not establish that an endpoint is secure.
